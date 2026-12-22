@@ -12,7 +12,7 @@
     <PackageVersion Include="NuGet.Packaging" Version="8.0.1" />
     <PackageVersion Include="NuGet.Protocol" Version="8.0.1" />
     <PackageVersion Include="System.Security.Cryptography.Xml" Version="11.0.1" />
-    <PackageVersion Include="YamlDotNet" Version="18.1.1" />
+    <PackageVersion Include="YamlDotNet" Version="18.1.2" />
     <PackageVersion Include="xunit" Version="2.9.3" />
     <PackageVersion Include="xunit.runner.visualstudio" Version="4.0.2" />
     <!-- Transitive pin: SSH.NET 2023.0.1 (pulled in by Stride.Core.Assets.CompilerApp) has a known high-severity vulnerability (GHSA-q939-rpr3-3284), fixed in 2024.1.0+ -->
